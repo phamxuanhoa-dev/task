@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Task Manager</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Phần 1: Bổ sung tại bàn -->
+        <section class="section">
+            <h2 class="section-label">補充</h2>
+            <div class="filter-tabs">
+                <button class="tab active" data-group="1-6">1-6</button>
+                <button class="tab" data-group="10-14">10-14</button>
+                <button class="tab" data-group="20-25">20-25</button>
+                <button class="tab" data-group="31-34">31-34</button>
+            </div>
+            <div class="tables-grid" id="tables-grid">
+                <!-- Thẻ bàn sẽ được tạo động bằng JS -->
+            </div>
+        </section>
+
+        <!-- Phần 2: Chuẩn bị -->
+        <section class="section">
+            <h2 class="section-label">仕込み</h2>
+            <div class="prep-cards">
+                <div class="prep-card" data-item="lam-dau">
+                    <span class="status-icon">✗</span>
+                    <span class="item-name">豆腐</span>
+                </div>
+                <div class="prep-card" data-item="minikaisho">
+                    <span class="status-icon">✗</span>
+                    <span class="item-name">ミニ海藻</span>
+                </div>
+                <div class="prep-card" data-item="do-sot">
+                    <span class="status-icon">✗</span>
+                    <span class="item-name">ソース</span>
+                </div>
+            </div>
+            <button class="reset-btn" id="reset-btn">RESET</button>
+        </section>
+    </div>
+
+    <!-- Phần 3: Reset Footer - Removed -->
+
+    <script src="script.js"></script>
+</body>
+</html>

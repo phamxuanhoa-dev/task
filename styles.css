@@ -1,0 +1,231 @@
+/* Modern Japanese Minimalism (Zen) Styles with Liquid Glass Effect */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif; /* Simple, clean font for Zen feel */
+    user-select: none; /* Prevent text selection */
+}
+
+body {
+    background: linear-gradient(135deg, #FDFBF7 0%, #F8F6F0 100%); /* Subtle gradient for liquid feel */
+    color: #333; /* Dark text for contrast */
+    overflow-x: hidden; /* No horizontal scroll */
+    user-select: none; /* Prevent text selection */
+    -webkit-touch-callout: none; /* Disable callout on iOS */
+    -webkit-user-select: none; /* Disable selection on iOS */
+    -khtml-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+}
+
+.container {
+    padding: 20px;
+    max-width: 100vw;
+    min-height: 100vh;
+}
+
+.container {
+    padding: 20px;
+    max-width: 100vw;
+    min-height: 100vh;
+}
+
+/* Section Labels */
+.section-label {
+    font-size: 18px;
+    font-weight: normal;
+    color: #666;
+    margin: 15px;
+    text-align: center;
+}
+
+/* Filter Tabs */
+.filter-tabs {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.tab {
+    min-width: 60px;
+    min-height: 60px;
+    background: rgba(255, 255, 255, 0.7); /* Semi-transparent for glass */
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.tab.active {
+    background: rgba(213, 245, 227, 0.8); /* Xanh Mint with glass */
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border-color: rgba(168, 218, 220, 0.5);
+}
+
+.tab:hover {
+    transform: scale(0.95);
+}
+
+/* Tables Grid */
+.tables-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 15px;
+}
+
+.table-card {
+    background: rgba(255, 255, 255, 0.7); /* Semi-transparent for glass */
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 12px;
+    padding: 15px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+}
+
+.table-card.incomplete {
+    background: rgba(255, 213, 213, 0.8); /* Hồng nhạt with glass */
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+}
+
+.table-card.in-progress {
+    background: rgba(255, 245, 186, 0.8); /* Vàng bơ with glass */
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+}
+
+.table-card.complete {
+    background: rgba(213, 245, 227, 0.8); /* Xanh Mint with glass */
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+}
+
+.table-title {
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.items-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    gap: 10px;
+}
+
+.item-btn {
+    min-width: 60px;
+    min-height: 60px;
+    background: rgba(255, 255, 255, 0.7); /* Semi-transparent for glass */
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 8px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.item-btn.completed {
+    background: rgba(213, 245, 227, 0.8);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border-color: rgba(168, 218, 220, 0.5);
+}
+
+.item-btn .status-icon {
+    font-size: 18px;
+    margin-bottom: 2px;
+}
+
+.item-btn .item-name {
+    font-size: 12px;
+    text-align: center;
+}
+
+/* Prep Cards */
+.prep-cards {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.prep-card {
+    background: rgba(255, 255, 255, 0.95); /* More opaque white to avoid any tint */
+    border: 1px solid #DDD;
+    border-radius: 12px;
+    padding: 15px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.prep-card.completed {
+    background: #D5F5E3; /* Solid green for completed */
+}
+
+.prep-card .status-icon {
+    font-size: 24px;
+    margin-right: 15px;
+}
+
+.prep-card .item-name {
+    font-size: 18px;
+}
+
+/* Reset Footer - Removed */
+
+.reset-btn {
+    min-width: 200px;
+    min-height: 60px;
+    background: rgba(255, 213, 213, 0.8); /* Hồng nhạt with glass */
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.1);
+    display: block;
+    margin: 0 auto;
+}
+
+.reset-btn:hover {
+    transform: scale(0.95);
+}
+
+/* Button Press Effect */
+button:active {
+    transform: scale(0.95);
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    .container {
+        padding: 10px;
+    }
+    .tables-grid {
+        grid-template-columns: 1fr;
+    }
+}
